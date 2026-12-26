@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unfiltered AI Hub</title>
+<meta name="claude:search" content="A small directory of popular AI chat, image and video tools curated by @LeviTX0. Visitors follow on X to reveal the list, then filter it by category. Dark editorial style with a lime accent; a link hub or follow-to-unlock landing page.">
+<style>
+:root{--bg:#09070f;--card:#14111f;--line:#2b2541;--ink:#f1eefb;--mut:#a29bb8;--acc:#b79bff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:24px 18px 48px}h1{font:700 clamp(34px,9vw,60px)/1.05 Georgia,serif;margin:36px 0 12px}
+a{color:var(--acc)}.m{color:var(--mut)}button,.btn,input{font:inherit;border-radius:10px;padding:12px 16px;border:1px solid var(--line)}
+button,.btn{background:var(--card);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block}
+.p{background:var(--acc);color:#150d2b;border-color:var(--acc);font-weight:700}button:disabled{opacity:.4;cursor:default}
+input{width:100%;background:var(--bg);color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<style>
+body{background:radial-gradient(ellipse 70% 420px at 50% 0,#2c1850,transparent) no-repeat,var(--bg)}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800}.logo i{font-style:normal;width:44px;height:44px;border-radius:13px;display:grid;place-items:center;color:#150d2b}
+.logo i,.p{background:linear-gradient(100deg,#a875ff,#e57cc4);border-color:transparent}
+.pill{border:1px solid var(--line);border-radius:99px;padding:9px 14px;color:var(--ink);text-decoration:none;font-size:14px}
+.hero{text-align:center;margin:56px 0 36px}.hero h1{font:800 clamp(36px,10vw,64px)/1.05 system-ui,sans-serif;letter-spacing:-.03em;margin:22px 0 18px}
+.hero h1 span{background:linear-gradient(100deg,#b794ff,#ee8fcd);-webkit-background-clip:text;background-clip:text;color:transparent;display:block}
+#gate{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px}.tag{background:#2a1d47;color:var(--acc);border-radius:99px;padding:6px 12px;font-size:13px;white-space:nowrap}
+.w{width:100%;margin-top:10px}.r{display:flex;gap:10px;flex-wrap:wrap}[hidden]{display:none!important}
+</style>
+<header><div class="logo"><i>✦</i><div>UNFILTERED <span style="color:var(--acc)">AI HUB</span></div></div><a class="pill" href="https://x.com/LeviTX0" target="_blank" rel="noopener">Follow @LeviTX0 ↗</a></header>
+<div class="hero"><span class="pill" style="color:var(--acc)"><span style="color:#6ee7a8">●</span> THE AI TOOL DIRECTORY</span>
+<h1>Discover AI with <span>fewer limits.</span></h1>
+<p class="m">A handpicked set of AI chat, image and video tools. Pick one, try it, and put it to work.</p></div>
+<section id="gate">
+<div class="top"><b>Unlock the tool list</b><span class="tag" id="step">STEP 1 OF 2</span></div>
+<p class="m">Paste your X post link to continue</p>
+<input id="post" inputmode="url" aria-label="X post link" placeholder="https://x.com/LeviTX0/status/...">
+<button class="p w" id="next">Continue</button>
+<p id="msg" class="m" style="font-size:13px">Share a post on X, then paste its link here.</p>
+<hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
+<b>STEP 2 · Follow @LeviTX0</b><p class="m">Open my profile, follow, then confirm below.</p>
+<div class="r"><a class="btn" id="follow" href="https://x.com/intent/follow?screen_name=LeviTX0" target="_blank" rel="noopener">Follow on X ↗</a><button class="p" id="done" disabled>I've followed</button></div>
+<p class="m" style="margin-bottom:0;font-size:13px">Honour system: this page cannot check your X account.</p>
+</section>
+<style>#list{margin-top:28px}#tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;color:var(--ink);text-decoration:none}.c:hover{border-color:var(--acc)}.c small{color:var(--acc)}.c p{margin:6px 0 0;color:var(--mut)}</style>
+<section id="list" hidden><div id="tabs"></div><div id="grid"></div></section>
+<footer class="m" style="margin-top:40px;font-size:13px">Tools are third-party services, not owned by @LeviTX0. Features and pricing can change. © 2026</footer>
+</main><script>
+// Edit this list: [name, category, description, link]
+const T=[
+["ChatX","Chat","Chat with a quick, no-sign-up start","https://chatx.ai"],
+["NoTrack","Chat","Privacy-focused chat","https://notrack.ai"],
+["Uncensored Chat","Chat","ChatGPT-style alternative","https://uncensored.chat"],
+["Unbottled","Chat","Several models, guest credits","https://unbottled.ai"],
+["Unrestrictable","Chat","Multi-model chat platform","https://unrestrictable.com"],
+["Grok","Chat","Handy for following X conversations","https://grok.com"],
+["Ideogram","Image","Graphics that include text","https://ideogram.ai"],
+["Leonardo","Image","Illustrations and concept art","https://leonardo.ai"],
+["Runway","Video","Generate and edit video","https://runwayml.com"],
+["Kling","Video","Text or image to video","https://klingai.com"]];
+const $=id=>document.getElementById(id);
+function show(c){$("grid").innerHTML=T.filter(t=>c=="All"||t[1]==c).map(t=>`<a class="c" href="${t[3]}" target="_blank" rel="noopener"><small>${t[1]}</small><br><b>${t[0]} ↗</b><p>${t[2]}</p></a>`).join("");
+for(const b of $("tabs").children)b.className=b.textContent==c?"p":""}
+["All","Chat","Image","Video"].forEach(c=>{const b=document.createElement("button");b.textContent=c;b.onclick=()=>show(c);$("tabs").append(b)});
+function open_(){$("gate").hidden=true;$("list").hidden=false}
+let linked=false,followed=false;
+const ok=()=>/^https:\/\/(www\.)?(x|twitter)\.com\/\w+\/status\/\d+/i.test($("post").value.trim());
+function check(){$("done").disabled=!(linked&&followed)}
+$("post").oninput=()=>{linked=false;$("step").textContent="STEP 1 OF 2";check()};
+$("next").onclick=()=>{linked=ok();$("msg").textContent=linked?"Link added. Now complete step 2.":"Enter a full X post link.";if(linked)$("step").textContent="STEP 2 OF 2";check()};
+$("follow").onclick=e=>{if(!linked){e.preventDefault();$("msg").textContent="Complete step 1 first.";return}followed=true;check()};
+$("done").onclick=()=>{open_();try{localStorage.setItem("open","1")}catch(e){}};
+show("All");try{if(localStorage.getItem("open"))open_()}catch(e){}
+</script></body></html>
